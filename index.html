@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- @@HEAD-START@@ -->
-<title>LILOPIA</title>
+<title>Play LILOPIA in Your Browser | Kids Pretend-Play Game</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="fonts/fonts.css">
 <!-- @@PWA-START@@ -->
@@ -137,6 +137,8 @@ svg.i{width:24px;height:24px;flex:none}
 .title-in{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
 .title img{width:min(64vmin,460px);max-height:58vh;height:auto;object-fit:contain;animation:float 4s ease-in-out infinite;filter:drop-shadow(0 18px 24px rgba(60,20,120,.25))}
 @keyframes float{50%{transform:translateY(-10px) rotate(-1deg)}}
+.play-intro{max-width:36rem;margin:0;font:700 14px/1.4 var(--body);padding:0 8px}
+.title-in{max-height:100%;overflow-y:auto}
 .menu{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .big{border:0;font:800 22px/1 var(--display);color:#fff;padding:16px 34px;min-height:58px;border-radius:999px;background:linear-gradient(135deg,#ff5fa8,#9a5cff 60%,#36a6ff);box-shadow:0 18px 30px -12px rgba(138,92,246,.75),inset 0 -4px 0 rgba(0,0,0,.12);transition:transform .15s;display:inline-flex;align-items:center;gap:10px}
 .big:hover{transform:translateY(-2px) scale(1.03)}
@@ -260,6 +262,7 @@ svg.i{width:24px;height:24px;flex:none}
       <button class="big" id="newBtn"></button>
       <button class="big alt" id="titleSettings" aria-label="Settings"></button>
     </div>
+    <p class="play-intro">Press New Game to start a fresh family in Sunshine Valley — it saves on this device, no sign-up needed.</p>
     <div class="confirm" id="newConfirm" hidden>
       <span>Start a new game? Your saved world on this device will be replaced.</span>
       <div><button class="btn danger" id="newYes">Start new game</button><button class="btn" id="newNo">Keep playing my world</button></div>
